@@ -22,8 +22,6 @@
 
 <br/><br/>
 
-[Demo](#) · [Routes](#routes) · [Skins](#skins) · [Contact API](#contact-api)
-
 </div>
 
 ---
@@ -99,19 +97,6 @@ npm run typecheck   # TypeScript check
 </details>
 
 ---
-
-## Skins
-
-`data-skin` on `<html>` switches the palette and effects. Every skin uses a dark palette; the accent and atmosphere change with each one.
-
-| Skin | Inspiration |
-| --- | --- |
-| Persona | Persona series |
-| Toga | My Hero Academia |
-| Yofukashi no Uta | Call of the Night |
-| Nichijou | Nichijou |
-| Kill la Kill | Kill la Kill |
-| Terminal | **Secret skin** (internal id `dregxmoon`) |
 
 - Skins live in `src/lib/skins.ts`; their CSS variables in `src/styles/globals.css`.
 - Each skin has an original vector motif in `public/deco/skins.svg`, rendered by `SkinMotif` in the hero, `/otaku`, the 404 page, and the footer.
